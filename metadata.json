@@ -1,0 +1,6 @@
+{
+  "name": "Página de Vendas - Sonhos Doces Gourmet",
+  "description": "Landing page de vendas premium e responsiva para a confeitaria artesanal Sonhos Doces Gourmet por Jane Bastos em Feira de Santana - BA, com cardápio interativo e galeria de fotos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-script: "Pinyon Script", cursive;
+  --font-serif: "Playfair Display", serif;
+  --font-body: "Cormorant Garamond", serif;
+  
+  --color-brand-pink-light: #fff0f5;
+  --color-brand-pink: #ffb3c1;
+  --color-brand-pink-deep: #fb6f92;
+  --color-brand-pink-vibrant: #ff4d6d;
+  --color-brand-gold: #d4af37;
+  --color-brand-gold-soft: #c5a880;
+  --color-brand-cream: #fbf8f3;
+  --color-brand-chocolate: #23120b;
+  --color-brand-chocolate-light: #523a34;
+}
+
+/* Custom animated noise or gradient glows */
+@keyframes float-slow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-15px) rotate(5deg);
+  }
+}
+
+@keyframes float-slower {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-25px) rotate(-8deg);
+  }
+}
+
+@keyframes pulse-gold {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.4);
+  }
+  50% {
+    transform: scale(1.03);
+    box-shadow: 0 0 15px 4px rgba(212, 175, 55, 0.2);
+  }
+}
+
+@keyframes pulse-whatsapp {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.5);
+  }
+  50% {
+    transform: scale(1.08);
+    box-shadow: 0 0 20px 8px rgba(34, 197, 94, 0.25);
+  }
+}
+
+.animate-float-slow {
+  animation: float-slow 6s ease-in-out infinite;
+}
+
+.animate-float-slower {
+  animation: float-slower 8s ease-in-out infinite;
+}
+
+.animate-pulse-gold {
+  animation: pulse-gold 3s ease-in-out infinite;
+}
+
+.animate-pulse-whatsapp {
+  animation: pulse-whatsapp 2s infinite;
+}
+
+/* Base custom font application */
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-brand-cream);
+  color: var(--color-brand-chocolate);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 179, 193, 0.3);
+}
+
+.glow-pink {
+  box-shadow: 0 10px 30px -10px rgba(251, 111, 146, 0.25);
+}
+
+.glow-chocolate {
+  box-shadow: 0 15px 40px -15px rgba(35, 18, 11, 0.3);
+}
+
+/* Smooth reveal items for intersection observer if we want custom transitions */
+.reveal-item {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.reveal-item.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
